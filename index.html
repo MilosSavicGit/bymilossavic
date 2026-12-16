@@ -4,14 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- =========================================================================
-       CHANGED 23 Aug 2026 — two additions, nothing else touched:
-         1. meta description + canonical (there were none, so search engines
-            were inventing a description from whatever text they found first)
-         2. a link to naturist-beaches-france.html in the naturist card
-       ====================================================================== -->
-  <title>ScoutPlatform &mdash; BookScout, MusicScout, FilmScout, BeachScout and worldwide discovery tools</title>
-  <meta name="description" content="BookScout, MusicScout, FilmScout and the ScoutPlatform family: books, music, films, beaches, city parking, road exploration, hotels and EV road-trip charging." />
+  <title>ScoutPlatform &mdash; BookScout, MusicScout, FilmScout, BeachScout, Pomalo and more</title>
+  <meta name="description" content="Free tools by Milos Savic: BookScout, MusicScout, FilmScout, BeachScout, Pomalo (learn Serbian), RoadScout, ParkingScout, EVchargeScout and HotelScout." />
   <link rel="canonical" href="https://bymilossavic.com/" />
 
   <script type="application/ld+json">
@@ -103,7 +97,7 @@
         "url": "https://milossavicgit.github.io/BeachScout/",
         "applicationCategory": "TravelApplication",
         "operatingSystem": "Android, Web browser",
-        "description": "Find beaches worldwide on one map: naturist and dog-friendly beaches, sea conditions, nearby parking and accommodation. Free, no account needed.",
+        "description": "Find beaches worldwide on one map: dog-friendly beaches, lake and river swimming, sea conditions, nearby parking and accommodation. Free, no account needed.",
         "author": {
           "@id": "https://bymilossavic.com/#milos-savic"
         },
@@ -121,7 +115,6 @@
           "price": "0",
           "priceCurrency": "EUR"
         },
-        "alternateName": "BeachScout: Naturist Beaches",
         "softwareVersion": "2.3",
         "installUrl": "https://play.google.com/store/apps/details?id=com.milossavic.beachscout"
       },
@@ -237,8 +230,8 @@
         "url": "https://milossavicgit.github.io/Learning-Serbian/",
         "applicationCategory": "EducationalApplication",
         "operatingSystem": "Web browser",
-        "inLanguage": ["sr", "en"],
-        "description": "A completely free, playful Serbian and English course made for children and suitable for beginners of any age, guided by Vrapko the sparrow. Ekavian or Ijekavian, Latin or Cyrillic. Web now, Android app coming after testing.",
+        "inLanguage": ["sr", "en", "it", "da", "fr", "es", "de", "nl", "sv"],
+        "description": "A completely free, playful course in Serbian made for children and suitable for beginners of any age, guided by Vrapko the sparrow. Serbian with English, Italian, Danish, French, Spanish, German, Dutch or Swedish, in both directions. Ekavian or Ijekavian, Latin or Cyrillic.",
         "audience": {
           "@type": "EducationalAudience",
           "educationalRole": "student",
@@ -318,231 +311,207 @@
       .grid,.grid.three,.legal-links,.tech{grid-template-columns:1fr}
       .wrap{padding:22px 12px 44px}
     }
+    .jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+    .jump a{background:var(--panel);border:1px solid var(--rule);border-radius:999px;padding:6px 12px;font-size:14px;color:var(--ink)}
+    .card{display:flex;flex-direction:column}.card .button-row{margin-top:auto;padding-top:14px}
+    .card.wide{grid-column:1/-1}
+    .card .badge{align-self:flex-start}
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header>
+    <header style="display:block">
       <div class="hero">
         <h1>ScoutPlatform</h1>
-        <div class="tagline">Simple exploration tools built with open data and community knowledge.</div>
-        <p class="lead">ScoutPlatform is an independent project by <a href="about.html">Milos Savic</a>. Its applications help people discover useful and interesting places around the world through open geographic data, clear maps and responsible community contributions.</p>
-        <div class="button-row">
-          <a class="btn" href="https://milossavicgit.github.io/BookScout/">Open BookScout</a>
-          <a class="btn" href="https://milossavicgit.github.io/MusicScout/MusicScout-V1.html">Open MusicScout</a>
-          <a class="btn" href="https://milossavicgit.github.io/FilmScout/">Open FilmScout</a>
-          <a class="btn" href="https://milossavicgit.github.io/BeachScout/">Open BeachScout</a>
-          <a class="btn" href="https://milossavicgit.github.io/Learning-Serbian/">Learn Serbian with Pomalo</a>
-          <a class="btn blue" href="https://play.google.com/store/apps/details?id=com.milossavic.beachscout">Get it on Google Play</a>
-          <a class="btn secondary" href="beachscout.html">Naturist Beach Guide</a>
-          <a class="btn secondary" href="stories.html">Stories &amp; field notes</a>
-          <a class="btn secondary" href="contact.html">Contact</a>
-        </div>
-      </div>
-      <div class="status-card">
-        <div class="badge">New &mdash; worldwide book discovery</div>
-        <h3>📚 BookScout</h3>
-        <p>Worldwide book discovery platform featuring bestseller charts, English translations, independent publishers and verified places to buy books.</p>
-        <ul>
-          <li>37 countries and 111 curated English-language editions</li>
-          <li>English translations with translator and publisher details</li>
-          <li>Independent publishers and direct buying links prioritised</li>
-          <li>Africa, Asia, Europe, the Americas and Oceania</li>
-        </ul>
-        <div class="button-row">
-          <a class="btn" href="https://milossavicgit.github.io/BookScout/">Launch BookScout</a>
-        </div>
+        <div class="tagline">Free tools for learning languages and discovering books, music, films and places.</div>
+        <p class="lead">An independent project by <a href="about.html">Milos Savic</a>. Every program below is free to use, works in a web browser and needs no subscription.</p>
+        <nav class="jump" aria-label="Programs">
+          <a href="#pomalo">🐦 Pomalo</a>
+          <a href="#bookscout">📚 BookScout</a>
+          <a href="#musicscout">🎵 MusicScout</a>
+          <a href="#filmscout">🎬 FilmScout</a>
+          <a href="#beachscout">🏖 BeachScout</a>
+          <a href="#roadscout">🛣 RoadScout</a>
+          <a href="#parkingscout">🚗 ParkingScout</a>
+          <a href="#evchargescout">⚡ EVchargeScout</a>
+          <a href="#hotelscout">🏨 HotelScout</a>
+        </nav>
       </div>
     </header>
 
-    <section class="stories-feature" aria-labelledby="stories-title">
-      <div class="badge planned">From the places, music and journeys behind the maps</div>
-      <h2 id="stories-title">Stories &amp; field notes</h2>
-      <p class="section-note">Photographs, first-hand observations and longer stories alongside the Scout tools. Start with a beach guide, follow an artist's story, or read notes from an electric road trip.</p>
-      <div class="grid three">
-        <div class="card"><h3>🎬 FilmScout: Fellini</h3><p>My view of Federico Fellini: his brush with death in 1967 and Mastroianni’s story of a blank script for La dolce vita.</p><a href="fellini.html">Read the Fellini story →</a></div>
-        <div class="card"><h3>🏖 BeachScout</h3><p>Read the first San Cataldo field note, with a July photograph of the free beach and first-hand observations of the shoreline.</p><a href="san-cataldo-beaches.html">Read the San Cataldo story →</a><br><a href="stories.html#beachscout">All beach stories →</a></div>
-        <div class="card"><h3>🎵 MusicScout</h3><p>The people and places behind the music, with listening links where available.</p><a href="stories.html#musicscout">Music stories →</a></div>
-        <div class="card"><h3>⚡ EVchargeScout</h3><p>Notes from actual routes, charging stops and the questions a route planner cannot answer alone.</p><a href="stories.html#evchargescout">EV journey notes →</a></div>
-      </div>
-      <div class="button-row"><a class="btn" href="stories.html">Explore all stories</a></div>
-    </section>
-
-    <section>
-      <div class="status-card">
-        <div class="badge">BeachScout 2.3 &mdash; live on Google Play</div>
-        <h3>New: dog-friendly beaches</h3>
-        <p>BeachScout now reads dog access straight from OpenStreetMap and shows it on the beach page, plus a whole-country map of every beach that records a dog rule. As far as we know, no other beach app does this.</p>
-        <ul>
-          <li>Dog access: allowed, on a lead, banned or seasonal</li>
-          <li>Country-wide maps for dog and naturist places</li>
-          <li>Accommodation within 3 km, with address and phone</li>
-          <li>Sea temperature, waves, wind and UV</li>
-          <li>Nearest public parking</li>
+    <section class="highlight" id="pomalo" aria-labelledby="pomalo-title">
+      <div class="badge">New &mdash; free, made for children</div>
+      <h2 id="pomalo-title" style="font-size:36px;margin-bottom:10px">🐦 Pomalo &middot; learn Serbian, little by little</h2>
+      <p class="lead">A playful language course guided by Vrapko the sparrow, who cheers every right answer and sings when an exercise is done. Made for children, with big buttons, pictures and short steps they can follow on their own &mdash; and just as good for adult beginners.</p>
+      <div class="grid" style="margin-top:14px">
+        <ul style="margin:0">
+          <li>Serbian with <strong>English, Italian, Danish, French, Spanish, German, Dutch or Swedish</strong>, in both directions</li>
+          <li>Ekavian or Ijekavian, Latin or Cyrillic script</li>
+          <li>51 lessons, each with a short grammar page</li>
+          <li>Mistakes come back for practice until they are learned</li>
+        </ul>
+        <ul style="margin:0">
+          <li>Pictures, word tiles and typing, from easy to harder</li>
+          <li>&ldquo;Repeat after me&rdquo;: say the sentence out loud and Vrapko listens</li>
+          <li>Try it straight away, without an account</li>
+          <li><strong>Completely free:</strong> no payments, no ads, no in-app purchases</li>
         </ul>
       </div>
-    </section>
-
-    <section>
-      <div class="section-head">
-        <h2>What you can search</h2>
-        <div class="section-note">BeachScout started as a beach map. It has grown into a way of asking practical questions about a stretch of coast before you drive to it.</div>
-      </div>
-
-      <div class="highlight">
-        <div class="badge">New in 2.3</div>
-        <h3>&#128021; Can I bring my dog?</h3>
-        <p>Most beach apps cannot answer this. BeachScout can, wherever a local mapper has recorded it. Open <strong>Dog beaches in this country</strong> and you get every beach in that country that states a rule, on one map, colour-coded:</p>
-        <div class="pill-row">
-          <span class="pill">Dogs allowed</span>
-          <span class="pill">Dedicated dog beach</span>
-          <span class="pill">On a lead</span>
-          <span class="pill warn">Dogs not allowed</span>
-          <span class="pill mid">Changes with the season</span>
-        </div>
-        <p style="margin-top:14px">Tap any dot for the full beach page: conditions, accommodation nearby, parking and coordinates. A ban is shown just as clearly as permission &mdash; knowing where you cannot go saves a wasted journey.</p>
-        <p class="caveat">Coverage depends entirely on what local mappers have recorded, and it is uneven. Germany, Croatia, Spain and the Netherlands are well mapped; many countries have almost nothing yet. A beach with no dog tag is not a beach that bans dogs &mdash; it is a beach nobody has recorded. BeachScout never guesses, and always tells you to check local signs.</p>
-      </div>
-
-      <div class="grid" style="margin-top:16px">
-        <div class="card">
-          <h3>&#128205; Detailed search</h3>
-          <p>Search 10 km around any town in the world, or 10 km around wherever you are standing.</p>
-          <ul>
-            <li>Beaches, lake and river swimming places</li>
-            <li>Naturist beaches, resorts and campsites</li>
-            <li>Beach resorts, lidos and swimming pools</li>
-            <li>Local names translated to English where the data allows</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>&#127958; Naturist places, country by country</h3>
-          <p>The whole of a country's naturist coastline on one map, in the same colours the search uses.</p>
-          <ul>
-            <li>Official and customary naturist beaches</li>
-            <li>Naturist resorts, villages and campsites</li>
-            <li>Naturist swimming pools</li>
-            <li>Browse as a map or as a grouped list</li>
-          </ul>
-          <!-- ADDED 23 Aug 2026. This is the only inbound link to the country
-               guide; without it the page is an orphan and ranks accordingly.
-               Rendered as a button rather than inline text: the global link
-               style is red and bold with no underline, which reads as emphasis
-               rather than as something you can click. Reuses .btn/.button-row
-               so it matches every other card on the page. -->
-          <p class="guide-link">Country guides &mdash; all 563 naturist locations in France, and what the official and customary labels actually mean. More countries to follow.</p>
-          <div class="button-row">
-            <a class="btn" href="naturist-beaches-france.html">Naturist beaches in France</a>
-          </div>
-        </div>
-        <div class="card">
-          <h3>&#127754; Beach conditions</h3>
-          <p>What the water is doing today, at that beach, before you set off.</p>
-          <ul>
-            <li>Air and sea temperature</li>
-            <li>Wave height and wind</li>
-            <li>UV index and rain</li>
-            <li>Sunset time</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>&#127976; Stay nearby and parking</h3>
-          <p>Practical detail for actually getting there and staying the night.</p>
-          <ul>
-            <li>Hotels, guest houses, apartments and campsites within 3 km</li>
-            <li>Full postal address in the local convention</li>
-            <li>Telephone number and official website</li>
-            <li>Nearest public parking, with walking directions</li>
-          </ul>
-        </div>
+      <div class="pill-row"><span class="pill">Web: available now</span><span class="pill mid">Android: coming soon to Google Play</span></div>
+      <div class="button-row">
+        <a class="btn" href="https://milossavicgit.github.io/Learning-Serbian/">Start learning with Pomalo</a>
       </div>
     </section>
 
     <section>
       <div class="section-head">
-        <h2>Applications</h2>
-        <div class="section-note">Each Scout application brings the same discovery idea to a different subject, from books, music and cinema to places around the world.</div>
+        <h2>Books, music and film</h2>
+        <div class="section-note">Culture from around the world, with charts, stories and links to the original sources.</div>
       </div>
-      <div class="grid">
-        <div class="card">
-          <div class="badge">New &mdash; worldwide book discovery</div>
+      <div class="grid three">
+        <div class="card" id="bookscout">
+          <div class="badge">Live &mdash; web</div>
           <h3>📚 BookScout</h3>
-          <p>Worldwide book discovery platform featuring bestseller charts, English translations, independent publishers and verified places to buy books.</p>
+          <p>Worldwide book discovery: bestseller charts, English translations, independent publishers and verified places to buy books.</p>
           <ul>
             <li>37 countries and 111 curated English-language editions</li>
             <li>Eastern and Western Europe listed separately</li>
             <li>Original language, translator and English publisher shown</li>
-            <li>Regional discovery across Africa, Asia, the Americas and Oceania</li>
-            <li>Independent publishers and publisher-direct links prioritised</li>
+            <li>Africa, Asia, the Americas and Oceania</li>
+            <li>Independent publishers and publisher-direct links first</li>
           </ul>
           <div class="button-row">
             <a class="btn" href="https://milossavicgit.github.io/BookScout/">Launch BookScout</a>
           </div>
         </div>
-        <div class="card">
+        <div class="card" id="musicscout">
           <div class="badge">Live &mdash; web</div>
           <h3>🎵 MusicScout</h3>
-          <p>Explore source-linked country music charts, specialist selections and artist stories, with links to listen on YouTube.</p>
+          <p>Country music charts with their sources, specialist selections and the stories of the artists behind the songs.</p>
+          <ul>
+            <li>Source-linked national charts</li>
+            <li>Specialist and personal selections</li>
+            <li>Artist stories</li>
+            <li>Listening links on YouTube</li>
+          </ul>
           <div class="button-row">
             <a class="btn" href="https://milossavicgit.github.io/MusicScout/MusicScout-V1.html">Launch MusicScout</a>
           </div>
         </div>
-        <div class="card">
-          <div class="badge">New &mdash; FilmScout v1</div>
+        <div class="card" id="filmscout">
+          <div class="badge">Live &mdash; FilmScout v1</div>
           <h3>🎬 FilmScout</h3>
-          <p>Discover European, world and US independent cinema through festival awards, critics’ picks, documentaries and director retrospectives.</p>
+          <p>European, world and US independent cinema, found through the people who judge it.</p>
+          <ul>
+            <li>Festival award winners</li>
+            <li>Critics&rsquo; picks</li>
+            <li>Documentaries</li>
+            <li>Director retrospectives</li>
+          </ul>
           <div class="button-row">
             <a class="btn" href="https://milossavicgit.github.io/FilmScout/">Launch FilmScout</a>
+            <a class="btn secondary" href="fellini.html">Read: Fellini</a>
           </div>
         </div>
-        <div class="card">
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Places and travel</h2>
+        <div class="section-note">Maps built on open geographic data, answering the practical questions you have before you set off.</div>
+      </div>
+      <div class="grid">
+        <div class="card wide" id="beachscout">
           <div class="badge">Live &mdash; web and Android</div>
           <h3>🏖 BeachScout</h3>
-          <p>Discover beaches, dog-friendly beaches, naturist beaches, swimming places, naturist resorts and campsites worldwide.</p>
-          <ul>
-            <li>Detailed 10 km search, worldwide</li>
-            <li>Search where you are standing</li>
-            <li>Dog access shown on every beach that records it</li>
-            <li>Country-wide dog and naturist maps</li>
-            <li>Sea conditions, accommodation and parking</li>
-            <li>Satellite and street maps</li>
-            <li>Community photos and descriptions</li>
-          </ul>
+          <p>Beaches and swimming places anywhere in the world on one map, with what you need to know before you drive there.</p>
+          <div class="grid" style="margin-top:6px">
+            <div>
+              <strong>&#128021; Can I bring my dog?</strong>
+              <p style="margin-top:6px">BeachScout reads dog rules from OpenStreetMap and shows a whole-country map of every beach that records one.</p>
+              <div class="pill-row">
+                <span class="pill">Dogs allowed</span>
+                <span class="pill">Dedicated dog beach</span>
+                <span class="pill">On a lead</span>
+                <span class="pill warn">Dogs not allowed</span>
+                <span class="pill mid">Changes with the season</span>
+              </div>
+            </div>
+            <div>
+              <strong>&#128205; Search and conditions</strong>
+              <ul>
+                <li>10 km search around any town, or where you are standing</li>
+                <li>Sea beaches, lake and river swimming, lidos and pools</li>
+                <li>Air and sea temperature, waves, wind, UV, rain and sunset</li>
+                <li>Hotels, guest houses and campsites within 3 km, with address and phone</li>
+                <li>Nearest public parking, satellite and street maps</li>
+                <li>Community photos and descriptions, reviewed before publication</li>
+              </ul>
+            </div>
+          </div>
+          <p class="caveat">Coverage depends on what local mappers have recorded. A beach with no dog rule is not a beach that bans dogs. BeachScout never guesses, and always tells you to check local signs.</p>
           <div class="button-row">
             <a class="btn" href="https://milossavicgit.github.io/BeachScout/">Launch BeachScout</a>
             <a class="btn blue" href="https://play.google.com/store/apps/details?id=com.milossavic.beachscout">Get it on Google Play</a>
-            <a class="btn secondary" href="beachscout.html">About BeachScout</a>
+            <a class="btn secondary" href="san-cataldo-beaches.html">Field note: San Cataldo</a>
           </div>
         </div>
-        <div class="card">
-          <div class="badge planned">Upgrade planned</div>
+        <div class="card" id="roadscout">
+          <div class="badge planned">Live &mdash; upgrade planned</div>
           <h3>🛣 RoadScout</h3>
-          <p>Discover cultural, historic and natural places along routes or near your current location.</p>
+          <p>Cultural, historic and natural places along your driving route, not just at your destination.</p>
           <ul>
             <li>Route-based exploration</li>
-            <li>Cultural and natural discovery</li>
-            <li>OpenStreetMap and Wikimedia resources</li>
-            <li>Future ScoutPlatform upgrade planned</li>
+            <li>Search near your current location</li>
+            <li>OpenStreetMap and Wikimedia sources</li>
           </ul>
           <div class="button-row">
             <a class="btn" href="https://milossavicgit.github.io/RoadScout/">Launch RoadScout</a>
           </div>
         </div>
-        <div class="card">
-          <div class="badge">New &mdash; free, made for children</div>
-          <h3>🐦 Pomalo &middot; learn Serbian</h3>
-          <p>Pomalo means &ldquo;little by little&rdquo;. It is a playful course in Serbian and English, guided by Vrapko the sparrow, who cheers every right answer and sings when an exercise is done. It is made for children, with big buttons, pictures and short steps they can follow on their own, and it works just as well for adult beginners.</p>
-          <p><strong>Completely free:</strong> no payments, no subscriptions, no in-app purchases. It runs in any web browser today, and an Android app will follow once testing is finished.</p>
+        <div class="card" id="parkingscout">
+          <div class="badge planned">Early access &mdash; web</div>
+          <h3>&#128663; ParkingScout</h3>
+          <p>A city&rsquo;s parking on one map, making clear which of it is free &mdash; the question every driver actually has.</p>
           <ul>
-            <li>English &rarr; Serbian, or Serbian &rarr; English</li>
-            <li>Ekavian or Ijekavian, Latin or Cyrillic script</li>
-            <li>Steps up from tapping answers to writing whole sentences</li>
-            <li>Pictures, stars and a song from Vrapko after each exercise</li>
-            <li>Mistakes come back for practice until they are learned</li>
-            <li>Android app coming after testing</li>
+            <li>Free, paid and unrecorded parking shown apart, free first</li>
+            <li>Customers-only parking hidden, so &ldquo;free&rdquo; means free</li>
+            <li>Time-limited spots flagged (1h / 2h)</li>
+            <li>EV charging: operator, cost, and whether you also pay for parking</li>
+            <li>Park-and-ride, city search and Google Maps links</li>
           </ul>
           <div class="button-row">
-            <a class="btn" href="https://milossavicgit.github.io/Learning-Serbian/">Start learning with Pomalo</a>
+            <a class="btn" href="https://milossavicgit.github.io/ParkingScout/">Launch ParkingScout</a>
+          </div>
+        </div>
+        <div class="card" id="evchargescout">
+          <div class="badge planned">Early access &mdash; web</div>
+          <h3>&#9889; EVchargeScout</h3>
+          <p>An EV road-trip planner: tell it where you are driving and your car&rsquo;s range, and it plans the charging stops.</p>
+          <ul>
+            <li>Real road routing with ferries and alternative routes</li>
+            <li>Stops on an 80% range safety margin; slow, fast and ultra-rapid chargers</li>
+            <li>Working alternatives within 5, 10 or 20 km of any stop</li>
+            <li>Overnight legs with accommodation nearby</li>
+            <li>156 EV models, operator and app per stop, ballpark cost</li>
+            <li>Vignette and road-toll warnings before a border</li>
+          </ul>
+          <div class="button-row">
+            <a class="btn" href="https://milossavicgit.github.io/EVchargeScout/">Launch EVchargeScout</a>
+          </div>
+        </div>
+        <div class="card" id="hotelscout">
+          <div class="badge planned">Early access &mdash; web</div>
+          <h3>&#127976; HotelScout</h3>
+          <p>Accommodation along a whole route rather than around one point &mdash; for the night you have not planned yet, somewhere between A and B.</p>
+          <ul>
+            <li>Search a whole route corridor</li>
+            <li>Hotels, motels, guest houses and campsites</li>
+            <li>Full address, telephone and official website</li>
+          </ul>
+          <div class="button-row">
+            <a class="btn" href="https://milossavicgit.github.io/HotelScout/">Launch HotelScout</a>
           </div>
         </div>
       </div>
@@ -551,125 +520,25 @@
     <section>
       <div class="section-head">
         <h2>Coming next</h2>
-        <div class="section-note">ScoutPlatform is designed to grow into a wider ecosystem of focused exploration tools.</div>
+        <div class="section-note">Planned additions to the family.</div>
       </div>
       <div class="grid">
-        <div class="card">
-          <div class="badge planned">Early access &mdash; web</div>
-          <h3>&#128663; ParkingScout</h3>
-          <p>A map of a city's parking that makes clear which of it is free &mdash; the question every driver actually has.</p>
-          <ul>
-            <li>Free, paid and unrecorded parking shown honestly apart, free first</li>
-            <li>Customers-only business parking hidden, so &ldquo;free&rdquo; means free</li>
-            <li>Time-limited spots flagged (1h / 2h) &mdash; a reminder to set the parking disc</li>
-            <li>EV charging from Open Charge Map: operator, cost, and whether you also pay for parking</li>
-            <li>Park-and-ride, city search and Google Maps links for every spot</li>
-          </ul>
-          <p class="caveat">Early access, cities being added. Parking comes from OpenStreetMap and chargers from Open Charge Map, prepared per city; where a city is thinly mapped the app says so, and unrecorded parking is never shown as free.</p>
-          <div class="button-row">
-            <a class="btn" href="https://milossavicgit.github.io/ParkingScout/">Launch ParkingScout</a>
-          </div>
-        </div>
-        <div class="card">
-          <div class="badge planned">Early access &mdash; web</div>
-          <h3>&#9889; EVchargeScout</h3>
-          <p>An EV road-trip charging planner: tell it where you're driving and your car's range, and it plans the charging stops so you never run flat.</p>
-          <ul>
-            <li>Real road routing with ferries and alternative routes &mdash; driving + charging + total time</li>
-            <li>Charging stops on an 80% range safety margin; chargers shown in three tiers (slow / fast / ultra-rapid)</li>
-            <li>Charger down or occupied? Tap it &mdash; or any point &mdash; to see working alternatives within 5/10/20&nbsp;km as &#9889; markers</li>
-            <li>Accommodation within 3&nbsp;km of any stop, and long trips split into overnight legs with a HotelScout link</li>
-            <li>156 EV models (incl. Chinese brands), operator &amp; which app per stop, and a ballpark charging cost</li>
-            <li>Vignette / road-toll warnings with official buy-links before you cross a border</li>
-          </ul>
-          <p class="caveat">Early access. Chargers from Open Charge Map; routing and location-aware place search from OpenStreetMap (Valhalla / Photon / Nominatim) &mdash; fully keyless. Charging and ferry times are estimates; live charger status lives in your charging app &mdash; always check a charger and your real range.</p>
-          <div class="button-row">
-            <a class="btn" href="https://milossavicgit.github.io/EVchargeScout/">Launch EVchargeScout</a>
-          </div>
-        </div>
-        <div class="card">
-          <div class="badge planned">Early access &mdash; web</div>
-          <h3>&#127976; HotelScout</h3>
-          <p>Accommodation along a route rather than at a single point &mdash; for the night you have not planned yet, somewhere between A and B.</p>
-          <ul>
-            <li>Search a whole route corridor, not just one town</li>
-            <li>Hotels, motels, guest houses and campsites</li>
-            <li>Full address, telephone and official website</li>
-            <li>Built on the same open data as BeachScout</li>
-          </ul>
-          <p class="caveat">Early access &mdash; a working web version (v0.14) is live and being rebuilt on the BeachScout foundations. Accommodation from OpenStreetMap, routing from OSRM &mdash; keyless.</p>
-          <div class="button-row">
-            <a class="btn" href="https://milossavicgit.github.io/HotelScout/">Launch HotelScout</a>
-          </div>
-        </div>
-        <div class="card">
-          <h3>⛰ MountainScout</h3>
-          <p>Mountains, viewpoints and trails, with the ascent and the season made plain.</p>
-        </div>
-        <div class="card">
-          <h3>🏛 HeritageScout</h3>
-          <p>Historic sites and cultural places, drawing on OpenStreetMap and Wikimedia.</p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="section-head">
-        <h2>Launch information</h2>
-        <div class="section-note">Information required by users and app stores, kept current with the published Android release.</div>
-      </div>
-      <div class="legal-links">
-        <a href="privacy.html"><strong>Privacy Policy</strong><br>Explains location use, analytics, user uploads and data handling.</a>
-        <a href="terms.html"><strong>Terms of Use</strong><br>Rules for using BeachScout and contributing content.</a>
-        <a href="contact.html"><strong>Contact / Support</strong><br>Contact information for support, privacy requests and removal requests.</a>
-        <a href="data-deletion.html"><strong>Data Deletion</strong><br>How to request deletion of your personal data and user-submitted content.</a>
-      </div>
-    </section>
-
-    <section>
-      <div class="section-head">
-        <h2>Community contributions</h2>
-        <div class="section-note">BeachScout is designed to become more useful as local users add knowledge.</div>
-      </div>
-      <div class="card">
-        <p>Users may contribute local beach information, including up to five photos and a short description of up to 300 characters. Contributions are reviewed before publication.</p>
-        <p>Contributors remain the owners of their photographs and descriptions. BeachScout receives permission only to store, moderate and display those contributions as part of the service.</p>
-      </div>
-    </section>
-
-    <section>
-      <div class="section-head">
-        <h2>Open technologies</h2>
-        <div class="section-note">ScoutPlatform is built around accessible web technologies and open geographic data.</div>
-      </div>
-      <div class="tech">
-        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>MapLibre</span>
-        <span>OpenStreetMap</span><span>Nominatim</span><span>Overpass API</span><span>Open Charge Map</span>
-        <span>Wikimedia</span><span>Supabase</span><span>GitHub Pages</span><span>Android WebView</span>
-        <span>Google Play</span>
-      </div>
-    </section>
-
-    <section>
-      <div class="section-head">
-        <h2>About the creator</h2>
-        <div class="section-note">Independent project by Milos Savic.</div>
-      </div>
-      <div class="card">
-        <p>BeachScout and ScoutPlatform were created by <a href="about.html">Milos Savic</a>. BeachScout began with a simple idea: to build a worldwide map useful to the naturist community, while also serving anyone looking for beaches and swimming places around the world.</p>
-        <p>The project is independent, community-oriented and built with the goal of remaining free or inexpensive to use.</p>
+        <div class="card"><h3>⛰ MountainScout</h3><p>Mountains, viewpoints and trails, with the ascent and the season made plain.</p></div>
+        <div class="card"><h3>🏛 HeritageScout</h3><p>Historic sites and cultural places, drawing on OpenStreetMap and Wikimedia.</p></div>
       </div>
     </section>
 
     <footer>
       <p>
         <a href="about.html">About</a> ·
+        <a href="stories.html">Stories &amp; field notes</a> ·
+        <a href="beachscout.html">Naturist beach guide</a> ·
+        <a href="contact.html">Contact</a> ·
         <a href="privacy.html">Privacy Policy</a> ·
         <a href="terms.html">Terms of Use</a> ·
-        <a href="contact.html">Contact</a> ·
         <a href="data-deletion.html">Data Deletion</a>
       </p>
-      <p>© 2026 Milos Savic / ScoutPlatform. BeachScout 2.3, live on web and Google Play.</p>
+      <p>© 2026 Milos Savic / ScoutPlatform. Map tools use OpenStreetMap data (ODbL) and Open Charge Map.</p>
       <p>Geographic names are used for practical search purposes and do not imply political positions.</p>
     </footer>
   </div>
