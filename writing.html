@@ -19,6 +19,7 @@
     h1{font-size:44px;line-height:1.05;margin:0 0 8px}
     .intro{color:var(--muted);font-size:18px;margin:0 0 26px}
     .list{display:grid;gap:14px}
+    .substack{display:inline-block;background:#ff6719;color:#fff;padding:11px 16px;border-radius:10px;margin:0 0 24px}.substack:hover{background:#e0560f;text-decoration:none}
     .item{display:grid;grid-template-columns:120px 1fr;gap:16px;background:var(--panel);border:1px solid var(--rule);border-radius:18px;padding:16px;color:var(--ink);font-weight:normal}
     .item:hover{text-decoration:none;border-color:var(--accent)}
     .item img{width:120px;height:120px;object-fit:cover;border-radius:12px;background:#ece7dc}
@@ -59,15 +60,15 @@
     ['es','Español'],['de','Deutsch'],['nl','Nederlands'],['sv','Svenska']
   ];
   const T = {
-    en:{title:'Writing',intro:'Stories about Italy, the Yugoslavia I grew up in, cinema and everyday life.',back:'← All stories',home:'← ScoutPlatform',orig:'Originally written in English.',sub:'Also on Substack',tr:'',locale:'en-GB'},
-    sr:{title:'Priče',intro:'Priče o Italiji, Jugoslaviji u kojoj sam odrastao, filmu i svakodnevnom životu.',back:'← Sve priče',home:'← ScoutPlatform',orig:'Original je napisan na engleskom.',sub:'Original na Substacku',tr:'Prevod sa engleskog.',locale:'sr-Latn'},
-    it:{title:'Racconti',intro:'Storie sull’Italia, sulla Jugoslavia in cui sono cresciuto, sul cinema e sulla vita di tutti i giorni.',back:'← Tutti i racconti',home:'← ScoutPlatform',orig:'Scritto originariamente in inglese.',sub:'L’originale su Substack',tr:'Tradotto dall’inglese.',locale:'it'},
-    da:{title:'Fortællinger',intro:'Historier om Italien, det Jugoslavien jeg voksede op i, film og hverdagsliv.',back:'← Alle fortællinger',home:'← ScoutPlatform',orig:'Oprindeligt skrevet på engelsk.',sub:'Originalen på Substack',tr:'Oversat fra engelsk.',locale:'da'},
-    fr:{title:'Récits',intro:'Des histoires sur l’Italie, la Yougoslavie de mon enfance, le cinéma et la vie de tous les jours.',back:'← Tous les récits',home:'← ScoutPlatform',orig:'Écrit à l’origine en anglais.',sub:'L’original sur Substack',tr:'Traduit de l’anglais.',locale:'fr'},
-    es:{title:'Relatos',intro:'Historias sobre Italia, la Yugoslavia en la que crecí, el cine y la vida cotidiana.',back:'← Todos los relatos',home:'← ScoutPlatform',orig:'Escrito originalmente en inglés.',sub:'El original en Substack',tr:'Traducido del inglés.',locale:'es'},
-    de:{title:'Geschichten',intro:'Geschichten über Italien, das Jugoslawien meiner Kindheit, das Kino und den Alltag.',back:'← Alle Geschichten',home:'← ScoutPlatform',orig:'Ursprünglich auf Englisch geschrieben.',sub:'Das Original auf Substack',tr:'Aus dem Englischen übersetzt.',locale:'de'},
-    nl:{title:'Verhalen',intro:'Verhalen over Italië, het Joegoslavië waarin ik opgroeide, film en het dagelijks leven.',back:'← Alle verhalen',home:'← ScoutPlatform',orig:'Oorspronkelijk in het Engels geschreven.',sub:'Het origineel op Substack',tr:'Vertaald uit het Engels.',locale:'nl'},
-    sv:{title:'Berättelser',intro:'Berättelser om Italien, det Jugoslavien jag växte upp i, film och vardagsliv.',back:'← Alla berättelser',home:'← ScoutPlatform',orig:'Ursprungligen skriven på engelska.',sub:'Originalet på Substack',tr:'Översatt från engelska.',locale:'sv'}
+    en:{follow:'Follow me on Substack',title:'Writing',intro:'Stories about Italy, the Yugoslavia I grew up in, cinema and everyday life.',back:'← All stories',home:'← ScoutPlatform',orig:'Originally written in English.',sub:'Also on Substack',tr:'',locale:'en-GB'},
+    sr:{follow:'Pratite me na Substacku',title:'Priče',intro:'Priče o Italiji, Jugoslaviji u kojoj sam odrastao, filmu i svakodnevnom životu.',back:'← Sve priče',home:'← ScoutPlatform',orig:'Original je napisan na engleskom.',sub:'Original na Substacku',tr:'Prevod sa engleskog.',locale:'sr-Latn'},
+    it:{follow:'Seguimi su Substack',title:'Racconti',intro:'Storie sull’Italia, sulla Jugoslavia in cui sono cresciuto, sul cinema e sulla vita di tutti i giorni.',back:'← Tutti i racconti',home:'← ScoutPlatform',orig:'Scritto originariamente in inglese.',sub:'L’originale su Substack',tr:'Tradotto dall’inglese.',locale:'it'},
+    da:{follow:'Følg mig på Substack',title:'Fortællinger',intro:'Historier om Italien, det Jugoslavien jeg voksede op i, film og hverdagsliv.',back:'← Alle fortællinger',home:'← ScoutPlatform',orig:'Oprindeligt skrevet på engelsk.',sub:'Originalen på Substack',tr:'Oversat fra engelsk.',locale:'da'},
+    fr:{follow:'Suivez-moi sur Substack',title:'Récits',intro:'Des histoires sur l’Italie, la Yougoslavie de mon enfance, le cinéma et la vie de tous les jours.',back:'← Tous les récits',home:'← ScoutPlatform',orig:'Écrit à l’origine en anglais.',sub:'L’original sur Substack',tr:'Traduit de l’anglais.',locale:'fr'},
+    es:{follow:'Sígueme en Substack',title:'Relatos',intro:'Historias sobre Italia, la Yugoslavia en la que crecí, el cine y la vida cotidiana.',back:'← Todos los relatos',home:'← ScoutPlatform',orig:'Escrito originalmente en inglés.',sub:'El original en Substack',tr:'Traducido del inglés.',locale:'es'},
+    de:{follow:'Folgen Sie mir auf Substack',title:'Geschichten',intro:'Geschichten über Italien, das Jugoslawien meiner Kindheit, das Kino und den Alltag.',back:'← Alle Geschichten',home:'← ScoutPlatform',orig:'Ursprünglich auf Englisch geschrieben.',sub:'Das Original auf Substack',tr:'Aus dem Englischen übersetzt.',locale:'de'},
+    nl:{follow:'Volg mij op Substack',title:'Verhalen',intro:'Verhalen over Italië, het Joegoslavië waarin ik opgroeide, film en het dagelijks leven.',back:'← Alle verhalen',home:'← ScoutPlatform',orig:'Oorspronkelijk in het Engels geschreven.',sub:'Het origineel op Substack',tr:'Vertaald uit het Engels.',locale:'nl'},
+    sv:{follow:'Följ mig på Substack',title:'Berättelser',intro:'Berättelser om Italien, det Jugoslavien jag växte upp i, film och vardagsliv.',back:'← Alla berättelser',home:'← ScoutPlatform',orig:'Ursprungligen skriven på engelska.',sub:'Originalet på Substack',tr:'Översatt från engelska.',locale:'sv'}
   };
   const SUBSTACK = 'https://milos699848.substack.com/p/';
   const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
@@ -102,6 +103,7 @@
     if(!s){
       document.title = T[lang].title + ' — Miloš Savić';
       main.append(el('h1', {}, T[lang].title), el('p', {className:'intro'}, T[lang].intro));
+      main.append(el('a', {className:'substack', href:'https://milos699848.substack.com/', target:'_blank', rel:'noopener'}, T[lang].follow + ' →'));
       const list = el('div', {className:'list'});
       for(const x of stories){
         const a = el('a', {className:'item', href:'#' + x.slug});
