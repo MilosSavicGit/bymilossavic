@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Writing &mdash; stories by Miloš Savić</title>
+  <meta name="description" content="Stories by Miloš Savić about Italy, Yugoslavia, cinema and everyday life, in English, Serbian, Italian, Danish, French, Spanish, German, Dutch and Swedish." />
+  <link rel="canonical" href="https://bymilossavic.com/writing.html" />
+  <style>
+    :root{--paper:#f4efe6;--panel:#fffdf8;--ink:#1c1a17;--muted:#7f7465;--rule:#d8cfbe;--accent:#b5471f}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Georgia,"Times New Roman",serif;background:var(--paper);color:var(--ink);line-height:1.65}
+    a{color:var(--accent);font-weight:bold;text-decoration:none} a:hover{text-decoration:underline}
+    .wrap{max-width:780px;margin:0 auto;padding:30px 18px 60px}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+    .langs{display:flex;gap:6px;flex-wrap:wrap}
+    .langs button{font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:999px;padding:4px 10px;cursor:pointer}
+    .langs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+    h1{font-size:44px;line-height:1.05;margin:0 0 8px}
+    .intro{color:var(--muted);font-size:18px;margin:0 0 26px}
+    .list{display:grid;gap:14px}
+    .item{display:grid;grid-template-columns:120px 1fr;gap:16px;background:var(--panel);border:1px solid var(--rule);border-radius:18px;padding:16px;color:var(--ink);font-weight:normal}
+    .item:hover{text-decoration:none;border-color:var(--accent)}
+    .item img{width:120px;height:120px;object-fit:cover;border-radius:12px;background:#ece7dc}
+    .item .ph{width:120px;height:120px;border-radius:12px;background:#ece7dc;display:grid;place-items:center;font-size:40px}
+    .item h2{font-size:22px;line-height:1.2;margin:0 0 6px}
+    .item p{margin:0;color:#3c352c;font-size:16px}
+    .date{color:var(--muted);font-size:14px;margin-bottom:4px}
+    article{background:var(--panel);border:1px solid var(--rule);border-radius:22px;padding:30px}
+    article h1{font-size:38px}
+    article .sub{font-size:19px;color:var(--muted);margin:0 0 18px;font-style:italic}
+    article .body p{margin:0 0 16px;font-size:18px}
+    article .body h3{font-size:22px;margin:28px 0 10px}
+    article .body hr{border:0;border-top:1px solid var(--rule);margin:26px 0}
+    article figure{margin:22px 0}
+    article figure img{display:block;max-width:100%;height:auto;border-radius:14px;margin:0 auto}
+    article figcaption{color:var(--muted);font-size:14px;text-align:center;margin-top:8px}
+    .note{border-top:1px solid var(--rule);margin-top:26px;padding-top:14px;color:var(--muted);font-size:15px}
+    .back{display:inline-block;margin-bottom:16px}
+    footer{border-top:1px solid var(--rule);margin-top:40px;padding-top:18px;color:var(--muted);font-size:14px}
+    @media(max-width:600px){h1{font-size:34px}article{padding:20px}article h1{font-size:30px}.item{grid-template-columns:84px 1fr}.item img,.item .ph{width:84px;height:84px}.wrap{padding:20px 12px 44px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a href="index.html" data-t="home">&larr; ScoutPlatform</a>
+      <div class="langs" role="group" aria-label="Language"></div>
+    </div>
+    <main id="main"><p>&hellip;</p></main>
+    <footer>
+      <p><a href="index.html">ScoutPlatform</a> · <a href="about.html">About</a> · <a href="stories.html">Stories &amp; field notes</a> · <a href="contact.html">Contact</a></p>
+      <p>&copy; 2026 Miloš Savić. All stories and photographs &copy; Miloš Savić.</p>
+    </footer>
+  </div>
+  <script>
+  const LANGS = [
+    ['en','English'],['sr','Srpski'],['it','Italiano'],['da','Dansk'],['fr','Français'],
+    ['es','Español'],['de','Deutsch'],['nl','Nederlands'],['sv','Svenska']
+  ];
+  const T = {
+    en:{title:'Writing',intro:'Stories about Italy, the Yugoslavia I grew up in, cinema and everyday life.',back:'← All stories',home:'← ScoutPlatform',orig:'Originally written in English.',sub:'Also on Substack',tr:'',locale:'en-GB'},
+    sr:{title:'Priče',intro:'Priče o Italiji, Jugoslaviji u kojoj sam odrastao, filmu i svakodnevnom životu.',back:'← Sve priče',home:'← ScoutPlatform',orig:'Original je napisan na engleskom.',sub:'Original na Substacku',tr:'Prevod sa engleskog.',locale:'sr-Latn'},
+    it:{title:'Racconti',intro:'Storie sull’Italia, sulla Jugoslavia in cui sono cresciuto, sul cinema e sulla vita di tutti i giorni.',back:'← Tutti i racconti',home:'← ScoutPlatform',orig:'Scritto originariamente in inglese.',sub:'L’originale su Substack',tr:'Tradotto dall’inglese.',locale:'it'},
+    da:{title:'Fortællinger',intro:'Historier om Italien, det Jugoslavien jeg voksede op i, film og hverdagsliv.',back:'← Alle fortællinger',home:'← ScoutPlatform',orig:'Oprindeligt skrevet på engelsk.',sub:'Originalen på Substack',tr:'Oversat fra engelsk.',locale:'da'},
+    fr:{title:'Récits',intro:'Des histoires sur l’Italie, la Yougoslavie de mon enfance, le cinéma et la vie de tous les jours.',back:'← Tous les récits',home:'← ScoutPlatform',orig:'Écrit à l’origine en anglais.',sub:'L’original sur Substack',tr:'Traduit de l’anglais.',locale:'fr'},
+    es:{title:'Relatos',intro:'Historias sobre Italia, la Yugoslavia en la que crecí, el cine y la vida cotidiana.',back:'← Todos los relatos',home:'← ScoutPlatform',orig:'Escrito originalmente en inglés.',sub:'El original en Substack',tr:'Traducido del inglés.',locale:'es'},
+    de:{title:'Geschichten',intro:'Geschichten über Italien, das Jugoslawien meiner Kindheit, das Kino und den Alltag.',back:'← Alle Geschichten',home:'← ScoutPlatform',orig:'Ursprünglich auf Englisch geschrieben.',sub:'Das Original auf Substack',tr:'Aus dem Englischen übersetzt.',locale:'de'},
+    nl:{title:'Verhalen',intro:'Verhalen over Italië, het Joegoslavië waarin ik opgroeide, film en het dagelijks leven.',back:'← Alle verhalen',home:'← ScoutPlatform',orig:'Oorspronkelijk in het Engels geschreven.',sub:'Het origineel op Substack',tr:'Vertaald uit het Engels.',locale:'nl'},
+    sv:{title:'Berättelser',intro:'Berättelser om Italien, det Jugoslavien jag växte upp i, film och vardagsliv.',back:'← Alla berättelser',home:'← ScoutPlatform',orig:'Ursprungligen skriven på engelska.',sub:'Originalet på Substack',tr:'Översatt från engelska.',locale:'sv'}
+  };
+  const SUBSTACK = 'https://milos699848.substack.com/p/';
+  const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+  const fromUrl = new URLSearchParams(location.search).get('lang');
+  const guess = (navigator.language||'en').slice(0,2).toLowerCase();
+  let lang = [fromUrl, store.get('writing-lang'), guess, 'en'].find(c => c && T[c]);
+  const cache = {};
+  const load = code => cache[code] || (cache[code] = fetch('writing/' + code + '.json').then(r => { if(!r.ok) throw new Error(r.status); return r.json(); }));
+  const el = (tag, attrs, text) => { const e = document.createElement(tag); Object.assign(e, attrs || {}); if(text != null) e.textContent = text; return e; };
+  const fmt = d => new Date(d + 'T12:00:00').toLocaleDateString(T[lang].locale, {day:'numeric', month:'long', year:'numeric'});
+  const firstImg = html => (html.match(/<img src="([^"]+)"/) || [])[1];
+
+  function langButtons(){
+    const box = document.querySelector('.langs'); box.replaceChildren();
+    for(const [code, name] of LANGS){
+      const b = el('button', {type:'button', lang:code}, name);
+      b.setAttribute('aria-pressed', code === lang);
+      b.onclick = () => { lang = code; store.set('writing-lang', code); render(); };
+      box.append(b);
+    }
+  }
+
+  async function render(){
+    langButtons();
+    document.documentElement.lang = lang === 'sr' ? 'sr-Latn' : lang;
+    const main = document.getElementById('main');
+    let stories;
+    try { stories = await load(lang); } catch(e) { stories = await load('en'); }
+    const slug = decodeURIComponent(location.hash.slice(1));
+    const s = stories.find(x => x.slug === slug);
+    main.replaceChildren();
+    if(!s){
+      document.title = T[lang].title + ' — Miloš Savić';
+      main.append(el('h1', {}, T[lang].title), el('p', {className:'intro'}, T[lang].intro));
+      const list = el('div', {className:'list'});
+      for(const x of stories){
+        const a = el('a', {className:'item', href:'#' + x.slug});
+        const src = firstImg(x.html);
+        a.append(src ? el('img', {src, alt:'', loading:'lazy'}) : el('div', {className:'ph'}, '✎'));
+        const t = el('div');
+        t.append(el('div', {className:'date'}, fmt(x.date)), el('h2', {}, x.title), el('p', {}, x.subtitle));
+        a.append(t); list.append(a);
+      }
+      main.append(list);
+      return;
+    }
+    document.title = s.title + ' — Miloš Savić';
+    const art = el('article');
+    art.append(el('a', {className:'back', href:'#'}, T[lang].back), el('div', {className:'date'}, fmt(s.date)), el('h1', {}, s.title));
+    const body = el('div', {className:'body'});
+    body.innerHTML = s.html; // our own stories, sanitised when imported
+    // Substack's subtitle is often just the opening sentence: show it only when it says something new
+    const squash = t => t.replace(/[\s“”"'‘’«»„.,…-]+/g, ' ').trim().toLowerCase();
+    if(s.subtitle && !squash(body.textContent).startsWith(squash(s.subtitle).slice(0, 40))) art.append(el('p', {className:'sub'}, s.subtitle));
+    body.querySelectorAll('a[href^="http"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+    art.append(body);
+    const note = el('p', {className:'note'});
+    note.append((lang === 'en' ? T.en.orig : T[lang].tr) + ' ');
+    note.append(el('a', {href: SUBSTACK + s.slug, target:'_blank', rel:'noopener'}, T[lang].sub + ' →'));
+    art.append(note);
+    main.append(art);
+    window.scrollTo(0, 0);
+  }
+  addEventListener('hashchange', render);
+  render();
+  </script>
+</body>
+</html>
