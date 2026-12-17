@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Writing &mdash; stories by Miloš Savić</title>
+  <title>Stories by Miloš Savić (Milos Savic) &mdash; in 9 languages</title>
   <meta name="description" content="Stories by Miloš Savić about Italy, Yugoslavia, cinema and everyday life, in English, Serbian, Italian, Danish, French, Spanish, German, Dutch and Swedish." />
   <link rel="canonical" href="https://bymilossavic.com/writing.html" />
   <style>
@@ -19,6 +19,7 @@
     h1{font-size:44px;line-height:1.05;margin:0 0 8px}
     .intro{color:var(--muted);font-size:18px;margin:0 0 26px}
     .list{display:grid;gap:14px}
+    h1 .by{display:block;font-size:20px;font-weight:normal;color:var(--muted);margin-top:6px}
     .substack{display:inline-block;background:#ff6719;color:#fff;padding:11px 16px;border-radius:10px;margin:0 0 24px}.substack:hover{background:#e0560f;text-decoration:none}
     .item{display:grid;grid-template-columns:120px 1fr;gap:16px;background:var(--panel);border:1px solid var(--rule);border-radius:18px;padding:16px;color:var(--ink);font-weight:normal}
     .item:hover{text-decoration:none;border-color:var(--accent)}
@@ -101,8 +102,10 @@
     const s = stories.find(x => x.slug === slug);
     main.replaceChildren();
     if(!s){
-      document.title = T[lang].title + ' — Miloš Savić';
-      main.append(el('h1', {}, T[lang].title), el('p', {className:'intro'}, T[lang].intro));
+      document.title = T[lang].title + ' — Miloš Savić (Milos Savic)';
+      const h1 = el('h1', {}, T[lang].title + ' ');
+      h1.append(el('span', {className:'by'}, 'Miloš Savić (Milos Savic)'));
+      main.append(h1, el('p', {className:'intro'}, T[lang].intro));
       main.append(el('a', {className:'substack', href:'https://milos699848.substack.com/', target:'_blank', rel:'noopener'}, T[lang].follow + ' →'));
       const list = el('div', {className:'list'});
       for(const x of stories){
@@ -116,7 +119,7 @@
       main.append(list);
       return;
     }
-    document.title = s.title + ' — Miloš Savić';
+    document.title = s.title + ' — Miloš Savić (Milos Savic)';
     const art = el('article');
     art.append(el('a', {className:'back', href:'#'}, T[lang].back), el('div', {className:'date'}, fmt(s.date)), el('h1', {}, s.title));
     const body = el('div', {className:'body'});
